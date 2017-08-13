@@ -1,6 +1,6 @@
 # Windows
 ### Starting
-Navigate to the directory in which Steadfast is installed
+Navigate to the directory in which Steadfast is installed        
 Run the `start.cmd` file to start
 
 ### Stopping
