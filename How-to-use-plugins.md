@@ -5,6 +5,6 @@ If the plugin is not in the form of a phar, something which happens often when d
 1. Download the plugin
 2. Place it in the plugins directory
 3. Unzip it, so the file structure is as shown here:
-```
-Steadfast2 Installation Directory <br>&#9;├── plugins<br>&#9;&#9;└── src<br>&#9;&#9;&#9;└── PluginName<br>&#9;&#9;&#9;&#9;└── plugin.yml```
+
+Steadfast2 Installation Directory <br>&#9;├── plugins<br>&#9;&#9;└── src<br>&#9;&#9;&#9;└── PluginName<br>&#9;&#9;&#9;&#9;└── plugin.yml
 4. Once the file structure is as shown above, you are good to go! Start the server and have fun!
