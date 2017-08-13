@@ -5,7 +5,7 @@
 3. Download Steadfast2's source from [HERE](https://github.com/Hydreon/Steadfast2/archive/master.zip)
 4. Extract the Steadfast zip in the same directory as the windows launcher
 5. Run the "start.cmd" file
-6. After setup, type "makeserver" to create a steadfast phar
+6. After setup, type "makeserver" to create a steadfast phar [NOTE: Before doing this, click me and read this](https://github.com/Hydreon/Steadfast2/wiki/Notes)
 7. Type "stop" to safely stop the server, then close the window
 8. Navigate to the plugins directory, then to the DevTools directory and copy the phar file that is there into the root directory (where Steadfast2 was installed). Name the phar "Software.phar"
 9. Run the "start.cmd" file again
