@@ -1,4 +1,4 @@
-##Installing Steadfast2 on Windows:
+# Installing Steadfast2 on Windows:
 
 1. Install [Visual C++ Studio 2015- x64 or x86](https://www.microsoft.com/en-us/download/confirmation.aspx?id=48145)
 2. Download Steadfast´s windows launcher from [HERE](https://github.com/Inactive-to-Reactive/Windows-PHP7-Launcher/archive/master.zip) (Originally from ImagicalMine, it works still)
